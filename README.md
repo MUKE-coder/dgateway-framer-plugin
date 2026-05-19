@@ -29,7 +29,7 @@ Each component has two output formats:
 
 ### From a zipped build (recommended)
 
-1. Download [`dgateway-framer-plugin-v1.0.0.zip`](https://github.com/MUKE-coder/dgateway-framer-plugin/releases/latest).
+1. Download [`dgateway-framer-plugin.zip`](https://14j7oh8kso.ufs.sh/f/HLxTbDBCDLwfH7rzKTBCDLwfiQb7ypA8NqdmaR9OJs6ego2E).
 2. In Framer, open any project → top-right menu → **Plugins** → **Add Plugin** →
    **Open from File** → select the zip.
 3. The DGateway icon appears in your plugin tray. Click to open.
