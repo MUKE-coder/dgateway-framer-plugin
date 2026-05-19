@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Framer plugin chrome — keep the panel borderless so it blends with
+   Framer's own right-side panel chrome. */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background: var(--framer-color-bg, #ffffff);
+  color: var(--framer-color-text, #000000);
+  font-family: var(--framer-font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif);
+  font-size: 12px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Tighter scrollbar matching Framer's look. */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: var(--framer-color-divider, #d6d6d6); border-radius: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+button { font-family: inherit; }
+input, select, textarea { font-family: inherit; }

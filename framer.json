@@ -1,0 +1,6 @@
+{
+  "id": "com.dgateway.framer-plugin",
+  "name": "DGateway",
+  "modes": ["canvas"],
+  "icon": "/icon.svg"
+}
